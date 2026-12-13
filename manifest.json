@@ -1,0 +1,27 @@
+{
+  "candidate_library": "liboqs 0.16.0",
+  "candidate_library_commit": "5a1a854b0dc9f2141bdc771c555ee60c37950183",
+  "claims": {
+    "harness": 10,
+    "source": 3,
+    "total": 18,
+    "unsupported": 2,
+    "untestable": 3
+  },
+  "files_in_sha256sums": 14,
+  "findings": {
+    "high": 1,
+    "low": 3,
+    "medium": 3
+  },
+  "harness_summary": "ALL_CHECKS: OK (tampered 1200/1200 implicit rejection per set; length_gate 15/15 per set)",
+  "pinned_commit": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "primary_digest": "010c059855fcd56d95eebc06380f19e6d25ac6a0cf2aa95b24d3c54e090398ad",
+  "primary_digest_definition": "sha256(SHA256SUMS file)",
+  "timing_median_ratio_run1": {
+    "ML-KEM-1024": 1.0,
+    "ML-KEM-512": 0.999,
+    "ML-KEM-768": 1.0
+  },
+  "upstream": "https://github.com/postfiatorg/postfiatd.git"
+}
